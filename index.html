@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="BFC — Baffa Food Center. Explore BFC burgers and pizza, presented in cinematic motion.">
+<title>BFC | Baffa Food Center</title>
+<link rel="icon" type="image/png" href="public/images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+
+<!-- ============ NAVBAR ============ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#home" class="nav__brand" aria-label="BFC — Baffa Food Center">
+      <img src="public/images/logo.png" alt="BFC" class="nav__logo" width="42" height="42">
+      <span class="nav__word">BFC</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Main navigation">
+      <a href="#home" class="nav__link is-active">Home</a>
+      <a href="#burgers" class="nav__link">Burgers</a>
+      <a href="#pizza" class="nav__link">Pizza</a>
+      <a href="#about" class="nav__link">About</a>
+      <a href="#contact" class="nav__link">Contact</a>
+    </nav>
+
+    <div class="nav__actions">
+      <button type="button" class="nav__burger" id="navToggle" aria-controls="navMobile" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile menu -->
+  <div class="nav__mobile" id="navMobile">
+    <a href="#home" class="nav__m-link">Home</a>
+    <a href="#burgers" class="nav__m-link">Burgers</a>
+    <a href="#pizza" class="nav__m-link">Pizza</a>
+    <a href="#about" class="nav__m-link">About</a>
+    <a href="#contact" class="nav__m-link">Contact</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <!-- Background: burger-1 video with image fallback -->
+  <div class="hero__media">
+    <video class="hero__video" muted loop playsinline preload="auto"
+           poster="public/images/burger-1.png" aria-hidden="true">
+      <source src="public/videos/burger-1.mp4" type="video/mp4">
+    </video>
+    <img src="public/images/burger-1.png" alt="" class="hero__fallback" aria-hidden="true" loading="eager" fetchpriority="high" decoding="async">
+    <div class="hero__scrim" aria-hidden="true"></div>
+  </div>
+
+  <div class="hero__content container">
+    <p class="hero__eyebrow reveal">Baffa Food Center</p>
+    <h1 class="hero__title reveal">
+      Bold Bites.<br>
+      <span class="accent">Cinematic</span> Taste.
+    </h1>
+    <p class="hero__sub reveal">
+      BFC's signature burgers and pizza, presented in motion.
+      Full menu, prices and branch details to be confirmed.
+    </p>
+    <div class="hero__cta reveal">
+      <a href="#burgers" class="btn btn--solid btn--lg">See Burgers</a>
+      <a href="#pizza" class="btn btn--ghost btn--lg">See Pizza</a>
+    </div>
+
+    <div class="hero__hint reveal" aria-hidden="true">
+      <span class="hero__hint-line"></span>
+      Scroll
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE STRIP ============ -->
+<div class="strip" aria-hidden="true">
+  <div class="strip__track">
+    <span>Signature Burgers</span><i>★</i>
+    <span>BFC Pizza</span><i>★</i>
+    <span>Baffa Food Center</span><i>★</i>
+    <span>Signature Burgers</span><i>★</i>
+    <span>BFC Pizza</span><i>★</i>
+    <span>Baffa Food Center</span><i>★</i>
+  </div>
+</div>
+
+<!-- ============ BURGERS ============ -->
+<section class="section" id="burgers">
+  <div class="container">
+    <div class="section__head reveal">
+      <p class="section__kicker">The BFC Signature Line</p>
+      <h2 class="section__title">Burgers Built<br>With <span class="accent">Attitude</span></h2>
+      <p class="section__lead">
+        Two signature burgers from BFC's lineup.
+        Exact product names, ingredients and prices to be confirmed.
+      </p>
+    </div>
+
+    <div class="cards">
+
+      <!-- Card 1 -->
+      <article class="card card--lg reveal" data-tilt>
+        <div class="card__media">
+          <img src="public/images/burger-1.png" alt="BFC signature chicken burger"
+               class="card__img" loading="lazy" decoding="async">
+          <span class="card__tag">Signature</span>
+        </div>
+        <div class="card__body">
+          <h3 class="card__title">BFC Burger</h3>
+          <p class="card__desc">
+            One of BFC's signature burgers. Full product name,
+            ingredients and price to be confirmed by the team.
+          </p>
+          <div class="card__foot">
+            <span class="card__note">Menu details coming soon</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="card card--lg reveal" data-tilt>
+        <div class="card__media">
+          <img src="public/images/burger-2.png" alt="BFC double chicken burger"
+               class="card__img" loading="lazy" decoding="async">
+          <span class="card__tag">Signature</span>
+        </div>
+        <div class="card__body">
+          <h3 class="card__title">BFC Burger</h3>
+          <p class="card__desc">
+            Another BFC favourite. Exact product name, ingredients
+            and price to be confirmed by the team.
+          </p>
+          <div class="card__foot">
+            <span class="card__note">Menu details coming soon</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ PIZZA SPOTLIGHT ============ -->
+<section class="spot" id="pizza">
+  <div class="spot__media">
+    <video class="spot__video" data-lazy-video muted loop playsinline preload="none"
+           poster="public/images/pizza.png" aria-hidden="true">
+      <source src="public/videos/pizza.mp4" type="video/mp4">
+    </video>
+    <img src="public/images/pizza.png" alt="" class="spot__fallback" aria-hidden="true" loading="lazy" decoding="async">
+    <div class="spot__glow" aria-hidden="true"></div>
+  </div>
+
+  <div class="spot__content container">
+    <p class="section__kicker reveal">BFC Pizza</p>
+    <h2 class="section__title reveal">Pizza That<br>Pulls You <span class="accent">In</span></h2>
+    <p class="spot__text reveal">
+      BFC's full pizza lineup — sizes, toppings and prices —
+      is being confirmed. Details will be published here
+      once verified by the team.
+    </p>
+
+    <ul class="spot__list reveal">
+      <li><strong>Coming Soon</strong><span>Full topping list and prices on the menu</span></li>
+      <li><strong>Check Back</strong><span>Details confirmed by BFC will appear here</span></li>
+    </ul>
+
+    <div class="spot__cta reveal">
+      <a href="#burgers" class="btn btn--solid btn--lg">See Burgers</a>
+      <a href="#contact" class="link-arrow">Find us ↓</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY BFC ============ -->
+<section class="section section--alt" id="about">
+  <div class="container">
+    <div class="section__head reveal">
+      <p class="section__kicker">Why BFC</p>
+      <h2 class="section__title">Fast Food.<br>Not Fast <span class="accent">Thinking</span></h2>
+    </div>
+
+    <div class="features">
+      <div class="feature reveal">
+        <div class="feature__num" aria-hidden="true">01</div>
+        <h3 class="feature__title">Signature Burgers</h3>
+        <p class="feature__text">
+          BFC's burger lineup is the centrepiece of the menu.
+          Product names, ingredients and prices to be confirmed.
+        </p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature__num" aria-hidden="true">02</div>
+        <h3 class="feature__title">Fresh Pizza</h3>
+        <p class="feature__text">
+          Pizza is a core BFC offering. Sizes, toppings and
+          prices will be listed here once confirmed by the team.
+        </p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature__num" aria-hidden="true">03</div>
+        <h3 class="feature__title">Find Us</h3>
+        <p class="feature__text">
+          Branch locations, phone numbers and opening hours are
+          being verified with the BFC team before going live.
+        </p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature__num" aria-hidden="true">04</div>
+        <h3 class="feature__title">Stay Updated</h3>
+        <p class="feature__text">
+          Full menu details, offers and ordering options will be
+          published as they are confirmed by BFC.
+        </p>
+      </div>
+    </div>
+
+    <!-- About strip with second burger video -->
+    <div class="about-strip reveal">
+      <div class="about-strip__video-wrap">
+        <video class="about-strip__video" data-lazy-video muted loop playsinline preload="none"
+               poster="public/images/burger-2.png" aria-hidden="true">
+          <source src="public/videos/burger-2.mp4" type="video/mp4">
+        </video>
+        <img src="public/images/burger-2.png" alt="" class="about-strip__fallback" aria-hidden="true" loading="lazy" decoding="async">
+      </div>
+      <div class="about-strip__text">
+        <h3>Watch It In Motion</h3>
+        <p>
+          BFC's food is presented in cinematic detail.
+          Product names, ingredients and prices will be published
+          once confirmed by the BFC team.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BANNER ============ -->
+<section class="cta-banner reveal">
+  <div class="container cta-banner__inner">
+    <div>
+      <h2 class="cta-banner__title">BFC — Coming Right Up.</h2>
+      <p class="cta-banner__text">
+        Online ordering is not yet available. Phone, WhatsApp and
+        in-branch ordering details will be published once confirmed
+        by the BFC team.
+      </p>
+    </div>
+    <div class="cta-banner__actions">
+      <a href="#contact" class="btn btn--light btn--lg">Find Us</a>
+      <a href="#about" class="btn btn--outline-light btn--lg">About BFC</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT / BRANCHES ============ -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section__head reveal">
+      <p class="section__kicker">Find Us</p>
+      <h2 class="section__title">Where to Find <span class="accent">BFC</span></h2>
+      <p class="section__lead">
+        Branch details, phone numbers, and opening hours are being
+        confirmed with the team. They'll appear here the moment they're
+        verified.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-card reveal">
+        <div class="contact-card__icon" aria-hidden="true">📍</div>
+        <h3>Branches</h3>
+        <p>Locations confirmed shortly. We'll post each branch with
+           its full address and map link here.</p>
+      </div>
+      <div class="contact-card reveal">
+        <div class="contact-card__icon" aria-hidden="true">📞</div>
+        <h3>Phone &amp; WhatsApp</h3>
+        <p>Call and WhatsApp numbers will be published once confirmed
+           by the BFC team.</p>
+      </div>
+      <div class="contact-card reveal">
+        <div class="contact-card__icon" aria-hidden="true">🕐</div>
+        <h3>Opening Hours</h3>
+        <p>Hours for each day will be listed here as soon as they're
+           verified. No guessing on our side.</p>
+      </div>
+      <div class="contact-card reveal">
+        <div class="contact-card__icon" aria-hidden="true">📷</div>
+        <h3>Social</h3>
+        <p>Follow BFC on social media for fresh menus, offers and new
+           drops. Links coming soon.</p>
+      </div>
+    </div>
+
+    <div class="note-box reveal">
+      <strong>Heads up:</strong>
+      Per BFC's own brief, no address, phone number, price, or social
+      link is shown on this page until it has been confirmed directly
+      with the team. Nothing is invented here.
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <img src="public/images/logo.png" alt="BFC — Baffa Food Center"
+           width="40" height="40">
+      <div>
+        <strong>BFC</strong>
+        <span>Baffa Food Center</span>
+      </div>
+    </div>
+
+    <nav class="footer__links" aria-label="Footer">
+      <a href="#burgers">Burgers</a>
+      <a href="#pizza">Pizza</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <p class="footer__fine">
+      © 2026 BFC — Baffa Food Center. All rights reserved.
+    </p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
